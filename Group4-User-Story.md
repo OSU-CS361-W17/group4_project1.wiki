@@ -3,12 +3,22 @@ Difficulty: [2,3,5]
 [people working on the story]
 Description: [general description implementation requirements]
 1) As a user, I want to place my ships before the game begins. Difficulty: 5 - Description: This will require the general communication to be placed between the front-end and back-end. The back-end will need to be implemented.
+Discuss: Test failed. Cannot load app.js.
 
 2) As a user, I want to attack during game play. Difficulty: 2 - Description: This will require a small command from the back-end, as well as end-game detection.
+Discuss: Test failed.
 
 3) As a user, I want the computer player to be able to fire back with some intelligence. Difficulty: 5 - Description: This will require significant coding for the AI, a simple random number generator could be used for the time being.
+Discuss: Test failed, game cannot load.
 
 4) As a user, I want the computer opponent to randomize its ship placements every game. Difficulty: 3 - Description: Requires back-end scripting to generate the JSON, can use array maps or random number generator with some simple algorithm
+-----------------------------
+J: It seems easy. We only need random points to placed the ships.
+D: But the random need check. If it out of boundary, program may crash.
+J: Not hard, ships have constant size.
+D: Means we need only three values check.
+Result: Test failed. We cannot know the test works.
+-----------------------------
 
 ------------ Require new UI elements or implementation of multiplayer ------------
 
