@@ -4,7 +4,7 @@ Difficulty: [2,3,5]
 Description: [general description implementation requirements]
 
 1) As a user, I want to place my ships before the game begins. Difficulty: 5 - Description: This will require the general communication to be placed between the front-end and back-end. The back-end will need to be implemented.
-Discuss: Test failed. Cannot load app.js.
+Discuss: Test passed. It worked.
 
 2) As a user, I want to attack during game play. Difficulty: 2 - Description: This will require a small command from the back-end, as well as end-game detection.
 Discuss: Test failed.
