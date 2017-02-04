@@ -12,9 +12,9 @@ Discuss: Test failed.
 3) As a user, I want the computer player to be able to fire back with some intelligence. Difficulty: 5 - Description: This will require significant coding for the AI, a simple random number generator could be used for the time being.
 Discuss: Test failed, game cannot load.
 
-4) As a user, I want the computer opponent to randomize its ship placements every game. Difficulty: 3 - Description: Requires back-end scripting to generate the JSON, can use array maps or random number generator with some simple algorithm
------------------------------
-Conversation:
+**4) As a user, I want the computer opponent to randomize its ship placements every game. Difficulty: 3 - Description: Requires back-end scripting to generate the JSON, can use array maps or random number generator with some simple algorithm**
+**-----------------------------**
+Conversation:********
 J: It seems easy. We only need random points to placed the ships.
 D: But the random need check. If it out of boundary, program may crash.
 J: Not hard, ships have constant size.
