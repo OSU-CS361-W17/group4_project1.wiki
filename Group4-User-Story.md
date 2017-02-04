@@ -2,6 +2,7 @@ Welcome to the group4_project1 wiki!
 Difficulty: [2,3,5]
 [people working on the story]
 Description: [general description implementation requirements]
+
 1) As a user, I want to place my ships before the game begins. Difficulty: 5 - Description: This will require the general communication to be placed between the front-end and back-end. The back-end will need to be implemented.
 Discuss: Test failed. Cannot load app.js.
 
