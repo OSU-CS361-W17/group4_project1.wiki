@@ -34,3 +34,5 @@ Result: Test failed. We cannot know the test works.
 9) As a user, I want to use items during games, so that I can have more fun. Difficulty 5 - Description: Allow players to use funny items to make games more fun.
 
 10)As a user, I want to control the game speed, so that I can play fast if I want. Difficulty 5 - Description: Allow players to speed up the fire animation.
+
+11)As a user, I need to be able to use the basic functionality, so that I can play the game. Difficulty: 5 - Description: Implementation of the basic back-end code. 
