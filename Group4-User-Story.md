@@ -16,7 +16,9 @@ Description: [general description implementation requirements]
 
 6) As a user, I want a history list, so that I can view my game history. Difficulty: 3 - Description: Requires significant UI element
 
-7) As a user, I want contact list, so that I can add friends. Difficulty: 5 - Description: Waiting for implementation of multiplayer 8) As a user, I want to choose different size of maps so that I can experience the different difficulty of games. Difficulty: 2 - Description: Set the size of a map before the beginning of a game.
+7) As a user, I want contact list, so that I can add friends. Difficulty: 5 - Description: Waiting for implementation of multiplayer 
+
+8) As a user, I want to choose different size of maps so that I can experience the different difficulty of games. Difficulty: 2 - Description: Set the size of a map before the beginning of a game.
 
 9) As a user, I want to use items during games, so that I can have more fun. Difficulty 5 - Description: Allow players to use funny items to make games more fun.
 
